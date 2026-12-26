@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATELIER — Comfort, Designed to Belong.</title>
+  <meta name="description" content="Bring timeless beauty and everyday comfort into your living space with furniture made to make you feel at home." />
+
+  <!-- Editorial Serif & Modern Sans-Serif Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Top Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Minimal Luxury Navigation Bar -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <a href="#home" class="brand-logo" aria-label="ATELIER Home">
+        <svg class="brand-mark" viewBox="0 0 28 28" width="24" height="24" fill="none" aria-hidden="true">
+          <path d="M5 24V13a9 9 0 0 1 18 0v11" stroke="currentColor" stroke-width="1.2" />
+          <path d="M9.5 24v-9.5a4.5 4.5 0 0 1 9 0V24" stroke="currentColor" stroke-width="1.1" opacity="0.65" />
+          <line x1="3" y1="24" x2="25" y2="24" stroke="currentColor" stroke-width="1.2" />
+        </svg>
+        <span class="brand-wordmark">ATELIER</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#collection" class="nav-link">Collection</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#collection" class="nav-cta">Explore Collection</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-inner" aria-label="Mobile Navigation">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#collection" class="mobile-link">Collection</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="#collection" class="btn btn-primary mobile-cta">Explore Collection</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- ============================================================
+         SECTION 1 — HERO
+         ============================================================ -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-content">
+        <p class="eyebrow hero-reveal" style="--delay: 0.08s">Living Collection</p>
+        <h1 class="hero-title hero-reveal" id="hero-heading" style="--delay: 0.2s">
+          Comfort, Designed to Belong.
+        </h1>
+        <p class="hero-description hero-reveal" style="--delay: 0.34s">
+          Bring timeless beauty and everyday comfort into your living space with
+          furniture made to make you feel at home.
+        </p>
+        <div class="hero-actions hero-reveal" style="--delay: 0.46s">
+          <a href="#collection" class="btn btn-primary">Explore Collection</a>
+          <a href="#about" class="link-editorial">
+            <span>Discover Our Design</span>
+            <svg viewBox="0 0 24 12" width="22" height="11" fill="none" aria-hidden="true">
+              <line x1="0" y1="6" x2="22" y2="6" stroke="currentColor" stroke-width="1.15" />
+              <polyline points="17,1 22,6 17,11" stroke="currentColor" stroke-width="1.15" fill="none" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Full, uncropped signature product image -->
+      <div class="hero-stage">
+        <figure class="hero-media-frame hero-image-reveal">
+          <img
+            src="assets/sofa-hero.jpg"
+            alt="Cream-colored modular curved sectional sofa with embossed textured upholstery, ribbed taupe accent cushions, sculpted marble pedestal side tables, and low circular marble coffee table in a warm sunlit living space"
+            width="1672"
+            height="941"
+            loading="eager"
+            decoding="sync"
+            class="hero-image"
+          />
+        </figure>
+      </div>
+
+      <a href="#pillars" class="hero-scroll-cue" aria-label="Scroll to Designed for Beautiful Living">
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2 — SOCIAL PROOF / BRAND PILLARS
+         ============================================================ -->
+    <section class="pillars-section" id="pillars" aria-labelledby="pillars-heading">
+      <div class="container">
+        <div class="section-intro section-intro-center reveal">
+          <h2 class="section-heading" id="pillars-heading">Designed for Beautiful Living</h2>
+        </div>
+
+        <ul class="pillars-grid" role="list">
+          <li class="pillar-item reveal" style="--stagger: 0s">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <polygon points="16,4 27,16 16,28 5,16" stroke="currentColor" stroke-width="1.15" />
+                <polygon points="16,9.5 21.5,16 16,22.5 10.5,16" stroke="currentColor" stroke-width="1" opacity="0.65" />
+              </svg>
+            </span>
+            <span class="pillar-label">Premium Materials</span>
+          </li>
+
+          <li class="pillar-item reveal" style="--stagger: 0.08s">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <circle cx="16" cy="16" r="10.5" stroke="currentColor" stroke-width="1.15" />
+                <path d="M5.5 16h21M16 5.5v21" stroke="currentColor" stroke-width="0.95" opacity="0.55" />
+                <circle cx="16" cy="16" r="3" stroke="currentColor" stroke-width="1.1" />
+              </svg>
+            </span>
+            <span class="pillar-label">Thoughtful Design</span>
+          </li>
+
+          <li class="pillar-item reveal" style="--stagger: 0.16s">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M6 20c0-5.5 4.5-9.5 10-9.5S26 14.5 26 20" stroke="currentColor" stroke-width="1.15" />
+                <path d="M9.5 20c0-3.5 2.9-6 6.5-6s6.5 2.5 6.5 6" stroke="currentColor" stroke-width="1" opacity="0.6" />
+                <line x1="4" y1="22.5" x2="28" y2="22.5" stroke="currentColor" stroke-width="1.15" />
+              </svg>
+            </span>
+            <span class="pillar-label">Exceptional Comfort</span>
+          </li>
+
+          <li class="pillar-item reveal" style="--stagger: 0.24s">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <rect x="6" y="7" width="20" height="18" rx="9" stroke="currentColor" stroke-width="1.15" />
+                <path d="M16 11v10M11 16h10" stroke="currentColor" stroke-width="1" opacity="0.6" />
+              </svg>
+            </span>
+            <span class="pillar-label">Timeless Quality</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3 — BENEFITS (ALTERNATING EDITORIAL)
+         ============================================================ -->
+    <section class="benefits-section" id="collection" aria-labelledby="benefits-heading">
+      <div class="container">
+        <div class="section-intro section-intro-center reveal">
+          <h2 class="section-heading section-heading-lg" id="benefits-heading">
+            More Than Furniture. A Feeling.
+          </h2>
+        </div>
+
+        <div class="benefits-list">
+          <!-- Benefit 1 -->
+          <article class="benefit-row">
+            <div class="benefit-media reveal" data-parallax-wrapper>
+              <div class="editorial-frame editorial-frame-wide">
+                <img
+                  src="assets/sofa-detail-comfort.jpg"
+                  alt="Close-up view of the curved cream sectional sofa backrest, plush square pillows, and elongated ribbed taupe bolster cushion"
+                  width="740"
+                  height="490"
+                  loading="lazy"
+                  class="editorial-img"
+                  data-parallax="18"
+                />
+              </div>
+            </div>
+
+            <div class="benefit-copy reveal" style="--stagger: 0.12s">
+              <span class="editorial-index">01</span>
+              <h3 class="benefit-title">Exceptional Comfort</h3>
+              <p class="benefit-text">
+                Soft seating and thoughtful shapes make everyday relaxation special.
+              </p>
+              <span class="copy-rule" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <!-- Benefit 2 (Reversed) -->
+          <article class="benefit-row benefit-row-reverse">
+            <div class="benefit-media reveal" data-parallax-wrapper>
+              <div class="editorial-frame editorial-frame-balanced">
+                <img
+                  src="assets/sofa-detail-design.jpg"
+                  alt="Curved cream chaise module resting on a rounded taupe plinth base beside a sculpted marble-topped pedestal side table and ribbed circular cushions"
+                  width="640"
+                  height="500"
+                  loading="lazy"
+                  class="editorial-img"
+                  data-parallax="-18"
+                />
+              </div>
+            </div>
+
+            <div class="benefit-copy reveal" style="--stagger: 0.12s">
+              <span class="editorial-index">02</span>
+              <h3 class="benefit-title">Timeless Design</h3>
+              <p class="benefit-text">
+                Beautiful forms that fit naturally into modern living spaces.
+              </p>
+              <span class="copy-rule" aria-hidden="true"></span>
+            </div>
+          </article>
+
+          <!-- Benefit 3 -->
+          <article class="benefit-row">
+            <div class="benefit-media reveal" data-parallax-wrapper>
+              <div class="editorial-frame editorial-frame-materials">
+                <img
+                  src="assets/sofa-detail-materials.jpg"
+                  alt="Macro detail showing embossed cream upholstery texture, channeled taupe cushions, honed marble side table top, dark glass vase, and warm brass bowl"
+                  width="580"
+                  height="410"
+                  loading="lazy"
+                  class="editorial-img"
+                  data-parallax="16"
+                />
+              </div>
+            </div>
+
+            <div class="benefit-copy reveal" style="--stagger: 0.12s">
+              <span class="editorial-index">03</span>
+              <h3 class="benefit-title">Quality Materials</h3>
+              <p class="benefit-text">
+                Carefully selected materials with attention to every detail.
+              </p>
+              <span class="copy-rule" aria-hidden="true"></span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4 — USE CASES / PERSONAS
+         ============================================================ -->
+    <section class="usecases-section" aria-labelledby="usecases-heading">
+      <div class="container">
+        <div class="section-intro section-intro-center reveal">
+          <h2 class="section-heading section-heading-lg" id="usecases-heading">
+            Made for the Way You Live
+          </h2>
+        </div>
+
+        <div class="usecases-grid">
+          <article class="usecase-card reveal" style="--stagger: 0s">
+            <button
+              class="usecase-trigger"
+              type="button"
+              data-detail-trigger
+              data-title="Modern Living Rooms"
+              data-subtitle="Everyday Gathering"
+              data-description="Comfortable furniture for everyday family living. Generous curved seating and calm natural tones anchor open rooms with effortless warmth and inviting ease."
+              data-image="assets/usecase-modern.jpg"
+              data-alt="Modern living room composition featuring the cream sectional sofa with ribbed taupe bolster and low circular marble coffee table"
+            >
+              <div class="usecase-media">
+                <img
+                  src="assets/usecase-modern.jpg"
+                  alt="Modern living room composition featuring the cream sectional sofa with ribbed taupe bolster and low circular marble coffee table"
+                  width="680"
+                  height="801"
+                  loading="lazy"
+                  class="usecase-img"
+                />
+              </div>
+              <div class="usecase-body">
+                <h3 class="usecase-title">Modern Living Rooms</h3>
+                <p class="usecase-desc">Comfortable furniture for everyday family living.</p>
+                <span class="card-link">
+                  <span>Discover More</span>
+                  <svg viewBox="0 0 20 10" width="18" height="9" fill="none" aria-hidden="true">
+                    <line x1="0" y1="5" x2="18" y2="5" stroke="currentColor" stroke-width="1.15" />
+                    <polyline points="14,1 18,5 14,9" stroke="currentColor" stroke-width="1.15" fill="none" />
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </article>
+
+          <article class="usecase-card reveal" style="--stagger: 0.1s">
+            <button
+              class="usecase-trigger"
+              type="button"
+              data-detail-trigger
+              data-title="Luxury Interiors"
+              data-subtitle="Architectural Harmony"
+              data-description="Beautiful pieces for elegant and sophisticated spaces. Sculpted proportions, tactile upholstery, and serene neutral surfaces harmonize naturally with wood, stone, and soft ambient light."
+              data-image="assets/usecase-luxury.jpg"
+              data-alt="Luxury interior corner pairing the cream lounge module with vertical fluted wood wall paneling, illuminated shelves, and sunlit greenery"
+            >
+              <div class="usecase-media">
+                <img
+                  src="assets/usecase-luxury.jpg"
+                  alt="Luxury interior corner pairing the cream lounge module with vertical fluted wood wall paneling, illuminated shelves, and sunlit greenery"
+                  width="552"
+                  height="690"
+                  loading="lazy"
+                  class="usecase-img"
+                />
+              </div>
+              <div class="usecase-body">
+                <h3 class="usecase-title">Luxury Interiors</h3>
+                <p class="usecase-desc">Beautiful pieces for elegant and sophisticated spaces.</p>
+                <span class="card-link">
+                  <span>Discover More</span>
+                  <svg viewBox="0 0 20 10" width="18" height="9" fill="none" aria-hidden="true">
+                    <line x1="0" y1="5" x2="18" y2="5" stroke="currentColor" stroke-width="1.15" />
+                    <polyline points="14,1 18,5 14,9" stroke="currentColor" stroke-width="1.15" fill="none" />
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </article>
+
+          <article class="usecase-card reveal" style="--stagger: 0.2s">
+            <button
+              class="usecase-trigger"
+              type="button"
+              data-detail-trigger
+              data-title="Relaxing Spaces"
+              data-subtitle="Quiet Retreat"
+              data-description="Create a peaceful place to rest and enjoy your time. Gentle curves, soft cushions, and warm daylight come together to turn quiet moments into daily rituals."
+              data-image="assets/usecase-relaxing.jpg"
+              data-alt="Calm corner featuring the rounded cream chaise lounge, marble pedestal side table, warm indirect wall lighting, and indoor olive tree"
+            >
+              <div class="usecase-media">
+                <img
+                  src="assets/usecase-relaxing.jpg"
+                  alt="Calm corner featuring the rounded cream chaise lounge, marble pedestal side table, warm indirect wall lighting, and indoor olive tree"
+                  width="680"
+                  height="850"
+                  loading="lazy"
+                  class="usecase-img"
+                />
+              </div>
+              <div class="usecase-body">
+                <h3 class="usecase-title">Relaxing Spaces</h3>
+                <p class="usecase-desc">Create a peaceful place to rest and enjoy your time.</p>
+                <span class="card-link">
+                  <span>Discover More</span>
+                  <svg viewBox="0 0 20 10" width="18" height="9" fill="none" aria-hidden="true">
+                    <line x1="0" y1="5" x2="18" y2="5" stroke="currentColor" stroke-width="1.15" />
+                    <polyline points="14,1 18,5 14,9" stroke="currentColor" stroke-width="1.15" fill="none" />
+                  </svg>
+                </span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5 — HOW IT WORKS / OUR DESIGN APPROACH
+         ============================================================ -->
+    <section class="approach-section" id="about" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section-intro section-intro-center reveal">
+          <h2 class="section-heading section-heading-lg" id="approach-heading">
+            From Design to Your Living Space
+          </h2>
+        </div>
+
+        <div class="approach-grid">
+          <div class="approach-track" aria-hidden="true"></div>
+
+          <article class="approach-step reveal" style="--stagger: 0s">
+            <div class="step-circle-wrap">
+              <div class="step-circle">
+                <img
+                  src="assets/step-design.jpg"
+                  alt="Organic warm earth-tone artwork above the curved silhouette of the cream sofa"
+                  width="430"
+                  height="430"
+                  loading="lazy"
+                  class="step-img"
+                />
+              </div>
+            </div>
+            <p class="step-number">Step 1</p>
+            <h3 class="step-title">Inspired Design</h3>
+            <p class="step-text">Every piece begins with a thoughtful design idea.</p>
+          </article>
+
+          <article class="approach-step reveal" style="--stagger: 0.12s">
+            <div class="step-circle-wrap">
+              <div class="step-circle">
+                <img
+                  src="assets/step-craft.jpg"
+                  alt="Close-up craftsmanship detail of ribbed circular taupe cushions on embossed cream upholstery"
+                  width="350"
+                  height="350"
+                  loading="lazy"
+                  class="step-img"
+                />
+              </div>
+            </div>
+            <p class="step-number">Step 2</p>
+            <h3 class="step-title">Crafted with Care</h3>
+            <p class="step-text">Focus on materials, details, and comfort.</p>
+          </article>
+
+          <article class="approach-step reveal" style="--stagger: 0.24s">
+            <div class="step-circle-wrap">
+              <div class="step-circle">
+                <img
+                  src="assets/step-living.jpg"
+                  alt="Honed circular marble coffee table styled with delicate blossoms in a dark glass vase, brass bowl, and stacked linen books before the sofa"
+                  width="455"
+                  height="455"
+                  loading="lazy"
+                  class="step-img"
+                />
+              </div>
+            </div>
+            <p class="step-number">Step 3</p>
+            <h3 class="step-title">Made for Living</h3>
+            <p class="step-text">Furniture designed to become part of your everyday life.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6 — FINAL CTA
+         ============================================================ -->
+    <section class="cta-section" id="contact" aria-labelledby="cta-heading">
+      <div class="cta-bg-wrap" aria-hidden="true">
+        <img
+          src="assets/cta-interior.jpg"
+          alt=""
+          width="1522"
+          height="650"
+          loading="lazy"
+          class="cta-bg-img"
+          data-parallax="24"
+        />
+        <div class="cta-veil"></div>
+      </div>
+
+      <div class="container cta-inner reveal">
+        <h2 class="cta-heading" id="cta-heading">
+          Your Space Deserves Something Special.
+        </h2>
+        <p class="cta-description">
+          Discover furniture that brings comfort, character, and beauty into your home.
+        </p>
+        <a href="#collection" class="btn btn-primary btn-lg">Explore Our Collection</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Quiet Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo" aria-label="ATELIER Home">
+          <svg class="brand-mark" viewBox="0 0 28 28" width="22" height="22" fill="none" aria-hidden="true">
+            <path d="M5 24V13a9 9 0 0 1 18 0v11" stroke="currentColor" stroke-width="1.2" />
+            <path d="M9.5 24v-9.5a4.5 4.5 0 0 1 9 0V24" stroke="currentColor" stroke-width="1.1" opacity="0.65" />
+            <line x1="3" y1="24" x2="25" y2="24" stroke="currentColor" stroke-width="1.2" />
+          </svg>
+          <span class="brand-wordmark">ATELIER</span>
+        </a>
+        <p class="footer-tagline">Comfort, designed to belong.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#collection" class="footer-link">Collection</a>
+        <a href="#about" class="footer-link">About</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </nav>
+
+      <p class="footer-copy">&copy; 2026 ATELIER</p>
+    </div>
+  </footer>
+
+  <!-- Serene Editorial Detail Modal (for "DISCOVER MORE" cards) -->
+  <div class="detail-modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-dialog">
+      <button class="modal-close" type="button" aria-label="Close detail view" data-modal-close>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+          <line x1="5" y1="5" x2="19" y2="19" stroke="currentColor" stroke-width="1.25" />
+          <line x1="19" y1="5" x2="5" y2="19" stroke="currentColor" stroke-width="1.25" />
+        </svg>
+      </button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modalImage" src="assets/usecase-modern.jpg" alt="" class="modal-img" />
+        </div>
+        <div class="modal-body">
+          <p class="eyebrow" id="modalSubtitle">Everyday Gathering</p>
+          <h3 class="modal-title" id="modalTitle">Modern Living Rooms</h3>
+          <p class="modal-description" id="modalDescription"></p>
+          <a href="#collection" class="btn btn-primary" data-modal-close>Explore Collection</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
